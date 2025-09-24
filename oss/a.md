@@ -1,4 +1,1 @@
-# a.md
-anyang
-university
-erica
+"hanyang\nuniversity\nerica\ndepartment of AI" 
